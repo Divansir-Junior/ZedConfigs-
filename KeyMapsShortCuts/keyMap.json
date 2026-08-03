@@ -1,0 +1,102 @@
+[
+    {
+        "context": "Editor",
+        "bindings": {
+            "ctrl-j": "workspace::ToggleBottomDock",
+            "ctrl-alt-l": "editor::Format",
+            "ctrl-shift-r": "editor::Rename",
+            "ctrl-d": "editor::DuplicateLineDown",
+            "ctrl-shift-d": "editor::DeleteLine",
+            "ctrl-up": "editor::MoveLineUp",
+            "ctrl-down": "editor::MoveLineDown",
+            "ctrl-/": "editor::ToggleComments",
+            "ctrl-shift-p": "editor::ToggleInlayHints",
+            "ctrl-shift-o": "outline::Toggle",
+            "ctrl-shift-f": "workspace::NewSearch",
+            "ctrl-space": "editor::ShowCompletions",
+            "f12": "editor::GoToDefinition",
+            "alt-f12": "editor::GoToTypeDefinition",
+            "shift-f12": "editor::FindAllReferences",
+            "f2": "editor::Rename",
+            "ctrl-b": "editor::GoToDefinition",
+        },
+    },
+    {
+        "context": "Editor && edit_prediction",
+        "bindings": {
+            "tab": "editor::AcceptEditPrediction",
+        },
+    },
+    {
+        "context": "Workspace",
+        "bindings": {
+            "ctrl-1": "workspace::ToggleLeftDock",
+            "ctrl-2": "workspace::ToggleRightDock",
+            "ctrl-j": "workspace::ToggleBottomDock",
+            "ctrl-shift-t": "workspace::ReopenClosedItem",
+            "ctrl-shift-n": "workspace::NewTerminal",
+            "ctrl-shift-e": "project_panel::ToggleFocus",
+            "ctrl-shift-g": "git_panel::ToggleFocus",
+            "ctrl-p": "file_finder::Toggle",
+            "ctrl-shift-p": "command_palette::Toggle",
+            "ctrl-r": [
+                "task::Spawn",
+                {
+                    "task_name": "r/python",
+                },
+            ],
+            "ctrl-alt-r": [
+                "task::Spawn",
+                {
+                    "task_name": "r/rust",
+                },
+            ],
+            "ctrl-t": [
+                "task::Spawn",
+                {
+                    "task_name": "freebuff",
+                },
+            ],
+            "ctrl-alt-t": [
+                "task::Spawn",
+                {
+                    "task_name": "ts/typecheck",
+                },
+            ],
+            "ctrl-alt-b": [
+                "task::Spawn",
+                {
+                    "task_name": "ts/build",
+                },
+            ],
+            "ctrl-alt-s": "git::StageHunk",
+            "ctrl-alt-u": "git::UndoStageHunk",
+            "ctrl-\\": "pane::SplitRight",
+            "ctrl-shift-\\": "pane::SplitDown",
+        },
+    },
+    {
+        "context": "Terminal",
+        "bindings": {
+            "ctrl-j": "workspace::ToggleBottomDock",
+            "ctrl-shift-c": "terminal::Copy",
+            "ctrl-shift-v": "terminal::Paste",
+        },
+    },
+    {
+        "bindings": {
+            "ctrl-shift-a": [
+                "agent::NewExternalAgentThread",
+                {
+                    "agent": {
+                        "custom": {
+                            "name": "claude-acp",
+                        },
+                    },
+                },
+            ],
+            "ctrl-shift-c": "agent::ToggleFocus",
+            "ctrl-shift-z": "workspace::ToggleZoom",
+        },
+    },
+]
